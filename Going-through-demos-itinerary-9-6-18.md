@@ -3,7 +3,7 @@
 1. Make a copy of the demo repository in the _dev repository.
 2. Write up your plan of work on the wiki in the _dev repository.
 3. Adapt the configuration so that it works with the official data bucket.
-    - This may take a few hours, a fair amount of the code won't be happy if the file structure is changed
+    - This may take a huge amount of time, a fair amount of the code won't be happy if the file structure is changed. All of the current demos are geared towards Yuncong's repo which does NOT share the file structure with the main repo.. I think I will run demos first and then implement this so I am not just wasting everyone's time reorganizing.
 4. Run Each script on each old brain using AWS/EC2 and compare the result to the old result.
 5. Document how to run the script.
 
@@ -24,6 +24,8 @@ There are currently 3:
 - The preprocessing demo [incomplete]
 - The computing patch features demo
 - The generating probability volumes demo
+
+I need to find exactly where in the pipeline the last two begin and end at.
 
 ### Plan of Work
 
