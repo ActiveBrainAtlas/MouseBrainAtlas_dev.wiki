@@ -24,6 +24,7 @@ There are currently 3:
 - The preprocessing demo [incomplete]
 - The computing patch features demo
 - The generating probability volumes demo
+
 Plus the 1 submitted to the journal, 4 total:
 - The registration demo
 
