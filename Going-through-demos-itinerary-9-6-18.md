@@ -24,6 +24,8 @@ There are currently 3:
 - The preprocessing demo [incomplete]
 - The computing patch features demo
 - The generating probability volumes demo
+Plus the 1 submitted to the journal, 4 total:
+- The registration demo
 
 I need to find exactly where in the pipeline the last two begin and end at.
 
