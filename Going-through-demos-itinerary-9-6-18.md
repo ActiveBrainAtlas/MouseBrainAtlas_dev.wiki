@@ -7,6 +7,8 @@
 4. Run Each script on each old brain using AWS/EC2 and compare the result to the old result.
 5. Document how to run the script.
 
+Some things to remember (for Alex). The code will change in the near future!! Yuncong plans to merge this with the repo under review himself and will undoubtedly make tweaks to parts of the code. I will likely need to override any changes I make now once he finished doing that. Additionally, keep an eye on all his documentation files and port over any changes AFTER he merges with the main repo.
+
 ### General Information
 
 5 major steps in the pipeline.
