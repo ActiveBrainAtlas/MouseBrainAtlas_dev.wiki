@@ -32,5 +32,5 @@ I need to find exactly where in the pipeline the last two begin and end at.
 
 ### Plan of Work
 
-Run through the patch feature demo. Annotate it, make a write up in here.
-Run through the generate probability volume demo. Annotate it, make a write up in here.
+Run through the patch feature demo. Annotate it, make a write up in [here](https://github.com/ActiveBrainAtlas/MouseBrainAtlas_dev/blob/master/doc/DemoComplete.md).
+Run through the generate probability volume demo. Annotate it, make a write up in [here](https://github.com/ActiveBrainAtlas/MouseBrainAtlas_dev/blob/master/doc/DemoComplete.md).
