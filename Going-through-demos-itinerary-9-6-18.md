@@ -9,6 +9,8 @@
 
 Some things to remember (for Alex). The code will change in the near future!! Yuncong plans to merge this with the repo under review himself and will undoubtedly make tweaks to parts of the code. I will likely need to override any changes I make now once he finished doing that. Additionally, keep an eye on all his documentation files and port over any changes AFTER he merges with the main repo.
 
+Update, the workstation is out of space to run any sort of demo... Yuncong has asked me not to remove any files in his directory so I do not have enough space to work. I'll have to delete some progress on the old brain and use an external hard drive..
+
 ### General Information
 
 5 major steps in the pipeline.
