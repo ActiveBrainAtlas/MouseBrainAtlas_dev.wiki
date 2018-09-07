@@ -1,3 +1,5 @@
+The document for the following day can be found [HERE](https://github.com/ActiveBrainAtlas/MouseBrainAtlas_dev/wiki/Meeting-9-7-2018)
+
 ### Current Itinerary
 
 1. Make a copy of the demo repository in the _dev repository.
