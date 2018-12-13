@@ -3,3 +3,4 @@
 - Initialize structure shapes
 - Initialize positions
 - Update positions
+- Updating the current atlas with new data
