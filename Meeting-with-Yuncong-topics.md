@@ -1,0 +1,5 @@
+- Current Classifiers and Detectors being used
+- Classifier training 
+- Initialize structure shapes
+- Initialize positions
+- Update positions
