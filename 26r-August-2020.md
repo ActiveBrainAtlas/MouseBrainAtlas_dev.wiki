@@ -16,7 +16,7 @@ Our next deadline is 9,10 Nov. Oversight meeting
 > 	Intrinsic	DK51 (F)  
 > Set #2 is NOT for the current meeting
 
-2. Align section-to-section (local is Elastex on 32X rediced sectios extrapolated to full section - so long as sectios are OK)
+2. Align section-to-section (local is Elastix on 32X rediced sectios extrapolated to full section - so long as sectios are OK)
 We are still working out the pipeline with CSHL/Bangalor.
 3. In short term - align atlas manually ; DK and BF to do this for DK52 AFTER ED and BF verify sections and labeling
 4. Display overlay data (Ch 2 and 3) using Neuroglancer (27 Uag Mtg to clarify this)
