@@ -18,12 +18,13 @@ Our next deadline is 9,10 Nov. Oversight meeting
 
 2. Align section-to-section (local is Elastex on 32X rediced sectios extrapolated to full section - so long as sectios are OK)
 We are still working out the pipeline with CSHL/Bangalor.
-3. In short term - align atlas manually
-4. Display data using Neuroglancer
-5. Access, display, and annotate puncta (labeled neurons)
-6. Assign each puncta an (x,y,z), and display in real units as a ball (same formal as with landmarks)
+3. In short term - align atlas manually ; DK and BF to do this for DK52 AFTER ED and BF verify sections and labeling
+4. Display overlay data (Ch 2 and 3) using Neuroglancer (27 Uag Mtg to clarify this)
+5. Access, display, and annotate DOTS! (labeled somata for now) - using CVAT
+6. Assign each puncta an (x,y,z), and display in real units as a ball (same formal as with landmarks) in Neurglancer
 
 ### Other tasks
-1. Simultaneous share and evaluate data across sites with Neuroglancer
-2. Add the shell of the brain
+1. Establish offsets for annotations to the three reference (Thionin) brains
+2. Simultaneous share and evaluate data across sites with Neuroglancer
+3. Add the shell of the brain
 
