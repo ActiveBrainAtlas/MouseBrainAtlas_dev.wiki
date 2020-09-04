@@ -1,5 +1,9 @@
 Our next deadline is 9,10 Nov. Oversight meeting
 
+## Fixing previous problems
+1. Litao and Ed can now present the original structures on the corresponding brains in a way that resolves Beth's issue.
+2. 
+
 ## Near-term Plan
 0. Obtaining data
 * Sexed matched pairs of complementary function. Priority is one sex matched pair.
