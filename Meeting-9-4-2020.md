@@ -22,7 +22,7 @@ Our next deadline is 9,10 Nov. Oversight meeting
 
 ## Progress Table
 
-| Projection    | Animal   |
+| Projection    | Animal   |  sec2sec alignment | Display 2 layers in neuroglancer | atlas2sections alignment | 
 |---------------|----------|
 | Geneoglosis	| DK52 (F) | 
 |		| DK39 (M) | 
