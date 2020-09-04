@@ -1,15 +1,5 @@
 Our next deadline is 9,10 Nov. Oversight meeting
 
-## Issue 1: Guiding questions:
-1.	What are your thoughts and experiences about team neuroscience and the U19? Some things would normally never happen - like the atlas project, which takes a collaborative process and significant infrastructure (hardware and coding); the modeling, which would normally never pass study sections that want "new" theory over understanding; and the brainstem FISH and brainstem 2P, which are high impact high risk. Other things could have been done on the single laboratory versus pairwisecollaboration.
-2.	How do you think this approach is shaping the next generation of scientists? Need to prep our junior scholars.
-3.	Is there something that could be done across the U19 consortium of all awards that would be particularly useful for early career members of these programs? Neuroglancer - enhanced for light level - is a means to bring scientific discussion across groups.
-
-## Issue 2: What does our software offer Neuroscience?
-Ability to combine and compare certain experimental data
-1.	Preparing and combining sections into a 3-D array using landmarks based on with cytological markers.
-2.	Tracing of synaptic projections.
-
 ## Near-term Plan
 0. Obtaining data
 * Sexed matched pairs of complementary function. Priority is one sex matched pair.
@@ -26,12 +16,14 @@ Ability to combine and compare certain experimental data
 > 	Intrinsic	DK51 (F)  
 > Set #2 is NOT for the current meeting
 
-2. Align section to section
-3. In short term - align atlas manually
-4. Display data using Neuroglancer
-5. Access, display, and annotate puncta (labeled neurons)
-6. Assign each puncta an (x,y,z), and display in real units as a ball (same formal as with landmarks)
+2. Align section-to-section (local is Elastix on 32X rediced sectios extrapolated to full section - so long as sectios are OK)
+We are still working out the pipeline with CSHL/Bangalor.
+3. In short term - align atlas manually ; DK and BF to do this for DK52 AFTER ED and BF verify sections and labeling
+4. Display overlay data (Ch 2 and 3) using Neuroglancer (27 Uag Mtg to clarify this)
+5. Access, display, and annotate DOTS! (labeled somata for now) - using CVAT
+6. Assign each puncta an (x,y,z), and display in real units as a ball (same formal as with landmarks) in Neurglancer
 
 ### Other tasks
-1. Simultaneous share and evaluate data across sites with Neuroglancer
-2. Add the shell of the brain
+1. Establish offsets for annotations to the three reference (Thionin) brains
+2. Simultaneous share and evaluate data across sites with Neuroglancer
+3. Add the shell of the brain
