@@ -28,7 +28,7 @@ Our next deadline is 9,10 Nov. Oversight meeting
 
 3. In short term - align atlas manually ; DK and BF to do this for DK52 AFTER ED and BF verify sections and labeling
 4. Display overlay data (Ch 2 and 3) using Neuroglancer (27 Uag Mtg to clarify this)
-5. Access, display, and annotate DOTS! (labeled somata for now) - using CVAT
+5. Access, display, and annotate DOTS! (labeled somata for now) - using neuroglancer.
 6. Assign each puncta an (x,y,z), and display in real units as a ball (same formal as with landmarks) in Neurglancer
 
 ## Progress Table
