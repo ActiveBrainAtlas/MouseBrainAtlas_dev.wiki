@@ -35,7 +35,7 @@ Our next deadline is 9,10 Nov. Oversight meeting
 
 | Projection    | Animal   |  sec2sec alnmnt | 3 layers in neuroglancer | atlas2sections alnmnt | Mark dots | display combined inslicer |
 |---------------|----------|--------------------|----------------------------------|--------------------------|---|---|
-| Geneoglosis	| DK52 (F) |         done       |             done                 |                          |   |   |
+| Geneoglosis	| DK52 (F) |         done       |             done                 |     Ready for dk and beth                     |   |   |
 |		| DK39 (M) |         done       |                9/5               |                          |   |   |
 | Masseter	| DK54 (F) |         Not tiff yet.           |                                  |                          |   |   |
 |  		| DK43 (M) |         done           |                                  |                          |   |   |
