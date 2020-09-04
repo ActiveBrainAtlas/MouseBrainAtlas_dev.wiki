@@ -2,7 +2,8 @@ Our next deadline is 9,10 Nov. Oversight meeting
 
 ## Fixing previous problems
 1. Litao and Ed can now present the original structures on the corresponding brains in a way that resolves Beth's issue.
-2. 
+2. Average atlas can be overlayed on any brain.
+3. Have shells created from masks for each of foundation brain. No average mask. No manually annotated and QA shells.
 
 ## Near-term Plan
 0. Obtaining data
